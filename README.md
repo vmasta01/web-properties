@@ -4,7 +4,7 @@ An index of the domains and sites I run. Source code for each site lives in its 
 
 | Domain | What it is | Status | Link |
 | --- | --- | --- | --- |
-| valuescoreboard.com | — | Live | https://valuescoreboard.com |
+| valuescoreboard.com | Business value creation & realization framework — connecting strategy, technology, and AI to measurable financial outcomes | Live | https://valuescoreboard.com |
 
 ---
 
